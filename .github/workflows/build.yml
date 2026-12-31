@@ -28,13 +28,13 @@ jobs:
         run: |
           cd ~/twrp
           . build/envsetup.sh >> ~/build.log 2>&1
-          lunch twrp_TB-8505X-eng >> ~/build.log 2>&1
+          lunch twrp_TB8505X-eng >> ~/build.log 2>&1
           mka recoveryimage -j$(nproc) >> ~/build.log 2>&1
 
       - uses: actions/upload-artifact@v7
         with:
           name: recovery
-          path: ~/twrp/out/target/product/TB-8505X/recovery.img
+          path: ~/twrp/out/target/product/TB8505X/recovery.img
 
       - uses: actions/upload-artifact@v7
         if: always()

@@ -20,7 +20,7 @@ jobs:
           mkdir -p ~/twrp && cd ~/twrp
           repo init --depth=1 -u https://github.com/minimal-manifest-twrp/platform_manifest_twrp_aosp.git -b twrp-12.1 >> ~/build.log 2>&1
           repo sync -c -j4 --force-sync --no-clone-bundle --no-tags --optimized-fetch --prune --fail-fast >> ~/build.log 2>&1
-          mkdir -p device/lenovo && mv "$GITHUB_WORKSPACE/tree" device/lenovo/TB-8505X
+          mkdir -p device/lenovo && mv "$GITHUB_WORKSPACE/tree" device/lenovo/TB8505X
 
       - name: Build
         env:

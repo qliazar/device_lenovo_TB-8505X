@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-DEVICE_PATH := device/lenovo/TB-8505X
+DEVICE_PATH := device/lenovo/TB8505X
 
 # For building with minimal manifest
 ALLOW_MISSING_DEPENDENCIES := true

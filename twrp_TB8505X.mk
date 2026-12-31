@@ -6,7 +6,7 @@
 
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, vendor/twrp/config/common.mk)
-$(call inherit-product, device/lenovo/TB-8505X/device.mk)
+$(call inherit-product, device/lenovo/TB8505X/device.mk)
 
 PRODUCT_DEVICE := TB8505X
 PRODUCT_NAME := twrp_TB8505X

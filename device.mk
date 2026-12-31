@@ -4,7 +4,7 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-LOCAL_PATH := device/lenovo/TB-8505X
+LOCAL_PATH := device/lenovo/TB8505X
 
 # Shipping API level (ro.product.first_api_level)
 PRODUCT_SHIPPING_API_LEVEL := 28

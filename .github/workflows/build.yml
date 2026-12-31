@@ -29,6 +29,7 @@ jobs:
           cd ~/twrp
           . build/envsetup.sh >> ~/build.log 2>&1
           lunch twrp_TB8505X-eng >> ~/build.log 2>&1
+          mkdir -p out/target/product/TB8505X/root
           mka recoveryimage -j$(nproc) >> ~/build.log 2>&1
 
       - uses: actions/upload-artifact@v7
